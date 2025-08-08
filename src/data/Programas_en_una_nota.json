@@ -1,0 +1,215 @@
+{
+  "semanaActual": "Juego_1",
+  "programas": {
+    "Juego_2": {
+      "id" : 2,
+      "fecha": "28/05/2025",
+      "link_programa": "https://youtu.be/WmAv0jjNTzQ?si=QPY4YBw6kg8nj2GB",
+      "canciones": [
+        {
+          "titulo": "Crazy In Love ft. JAY Z",
+          "artista": "Beyoncé",
+          "link_cancion": "https://youtu.be/ViwtNLUqkMY"
+        },
+        {
+          "titulo": "Hit me baby one more time",
+          "artista": "Britney Spears",
+          "link_cancion": "https://youtu.be/C-u5WLJ9Yk4"
+        },
+        {
+          "titulo": "Crimen",
+          "artista": "Gustavo Cerati",
+          "link_cancion": "https://www.youtube.com/watch?v=uLIs0j2WnlM&list=RDuLIs0j2WnlM&start_radio=1"
+        },
+        {
+          "titulo": "One more time",
+          "artista": "Daft Punk",
+          "link_cancion": "https://www.youtube.com/watch?v=FGBhQbmPwH8&list=RDFGBhQbmPwH8&start_radio=1"
+        },
+        {
+          "titulo": "Hips Don't Lie ft. Wyclef Jean",
+          "artista": "Shakira ft. Wyclef Jean",
+          "link_cancion": "https://www.youtube.com/watch?v=DUT5rEU6pqM&list=RDDUT5rEU6pqM&start_radio=1"
+        },
+        {
+          "titulo": "Mr. Brightside",
+          "artista": "The Killers",
+          "link_cancion": "https://www.youtube.com/watch?v=GAnR2aQMHfY&list=RDGAnR2aQMHfY&start_radio=1"
+        },
+        {
+          "titulo": "Gasolina",
+          "artista": "Daddy Yankee",
+          "link_cancion": "https://www.youtube.com/watch?v=CCF1_jI8Prk&list=RDCCF1_jI8Prk&start_radio=1"
+        },
+        {
+          "titulo": "In the End",
+          "artista": "Linkin Park",
+          "link_cancion": "https://www.youtube.com/watch?v=eVTXPUF4Oz4"
+        }
+      ],
+			"participantes": [
+				{
+					"nombre": "Paula Chaves",
+					"puntos": 3
+				},
+				{
+					"nombre": "Evelyn Botto",
+					"puntos": 10
+				},
+				{
+					"nombre": "Luli González",
+					"puntos": 1
+				},
+				{
+					"nombre": "Mortedor",
+					"puntos": 0
+				}
+			]
+    },
+    "Juego_1": {
+      "id" : 1,
+      "fecha": "21/05/2025",
+      "link_programa": "https://www.youtube.com/watch?v=5eDw5GrSxcI",
+      "canciones": [
+        {
+          "titulo": "Crazy In Love ft. JAY Z",
+          "artista": "Beyoncé",
+          "link_cancion": "https://youtu.be/ViwtNLUqkMY"
+        },
+        {
+          "titulo": "Hit me baby one more time",
+          "artista": "Britney Spears",
+          "link_cancion": "https://youtu.be/C-u5WLJ9Yk4"
+        },
+        {
+          "titulo": "Crimen",
+          "artista": "Gustavo Cerati",
+          "link_cancion": "https://www.youtube.com/watch?v=uLIs0j2WnlM&list=RDuLIs0j2WnlM&start_radio=1"
+        },
+        {
+          "titulo": "One more time",
+          "artista": "Daft Punk",
+          "link_cancion": "https://www.youtube.com/watch?v=FGBhQbmPwH8&list=RDFGBhQbmPwH8&start_radio=1"
+        },
+        {
+          "titulo": "Hips Don't Lie ft. Wyclef Jean",
+          "artista": "Shakira ft. Wyclef Jean",
+          "link_cancion": "https://www.youtube.com/watch?v=DUT5rEU6pqM&list=RDDUT5rEU6pqM&start_radio=1"
+        },
+        {
+          "titulo": "Mr. Brightside",
+          "artista": "The Killers",
+          "link_cancion": "https://www.youtube.com/watch?v=GAnR2aQMHfY&list=RDGAnR2aQMHfY&start_radio=1"
+        },
+        {
+          "titulo": "Gasolina",
+          "artista": "Daddy Yankee",
+          "link_cancion": "https://www.youtube.com/watch?v=CCF1_jI8Prk&list=RDCCF1_jI8Prk&start_radio=1"
+        },
+        {
+          "titulo": "In the End",
+          "artista": "Linkin Park",
+          "link_cancion": "https://www.youtube.com/watch?v=eVTXPUF4Oz4"
+        },
+        {
+          "titulo": "La Guitarra",
+          "artista": "Los Auténticos Decadentes",
+          "link_cancion": "https://www.youtube.com/watch?v=ID-iJOw9rLo&list=RDID-iJOw9rLo&start_radio=1"
+        },
+        {
+          "titulo": "Ahora te puedes marchar",
+          "artista": "Luis Miguel",
+          "link_cancion": "https://www.youtube.com/watch?v=yG7MPEQm1-w&list=RDyG7MPEQm1-w&start_radio=1"
+        },
+        {
+          "titulo": "Umbrella ft. JAY Z",
+          "artista": "Rihanna ft. JAY Z",
+          "link_cancion": "https://www.youtube.com/watch?v=CvBfHwUxHIk&list=RDCvBfHwUxHIk&start_radio=1"
+        },
+        {
+          "titulo": "Atrevete te te",
+          "artista": "Calle 13",
+          "link_cancion": "https://www.youtube.com/watch?v=vXtJkDHEAAc&list=RDvXtJkDHEAAc&start_radio=1"
+        },
+        {
+          "titulo": "Complicated",
+          "artista": "Avril Lavigne",
+          "link_cancion": "https://www.youtube.com/watch?v=5NPBIwQyPWE&list=RD5NPBIwQyPWE&start_radio=1"
+        },
+        {
+          "titulo": "Poker Face",
+          "artista": "Lady Gaga",
+          "link_cancion": "https://www.youtube.com/watch?v=bESGLojNYSo&list=RDbESGLojNYSo&start_radio=1"
+        },
+				{
+					"titulo": "Smells Like Teen Spirit",
+					"artista": "Nirvana",
+					"link_cancion": "https://www.youtube.com/watch?v=hTWKbfoikeg&list=RDhTWKbfoikeg&start_radio=1"
+				},
+				{
+					"titulo": "Despacito",
+					"artista": "Luis Fonsi ft. Daddy Yankee",
+					"link_cancion": "https://www.youtube.com/watch?v=kJQP7kiw5Fk"
+				},
+				{
+					"titulo": "Clocks",
+					"artista": "Coldplay",
+					"link_cancion": "https://www.youtube.com/watch?v=d020hcWA_Wg&list=RDd020hcWA_Wg&start_radio=1"
+				},
+				{
+					"titulo": "This Love",
+					"artista": "Maroon 5",
+					"link_cancion": "https://www.youtube.com/watch?v=XPpTgCho5ZA&list=RDXPpTgCho5ZA&start_radio=1"
+				},
+				{
+					"titulo": "Billie Jean",
+					"artista": "Michael Jackson",
+					"link_cancion": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y&list=RDZi_XLOBDo_Y&start_radio=1"
+				},
+				{
+					"titulo": "BIZCOCHITO",
+					"artista": "ROSALÍA",
+					"link_cancion": "https://www.youtube.com/watch?v=aG5C32aATKc&list=RDaG5C32aATKc&start_radio=1"
+				},
+				{
+					"titulo": "Start Me Up",
+					"artista": "The Rolling Stones",
+					"link_cancion": "https://www.youtube.com/watch?v=SGyOaCXr8Lw&list=RDSGyOaCXr8Lw&start_radio=1"
+				},
+				{
+					"titulo": "PIBE CANTINA",
+					"artista": "YERBA BRAVA",
+					"link_cancion": "https://www.youtube.com/watch?v=RvZNGjAcme8&list=RDRvZNGjAcme8&start_radio=1"
+				},
+				{
+					"titulo": "Como Alí",
+					"artista": "Los Piojos",
+					"link_cancion": "https://www.youtube.com/watch?v=vDA8vEvDaMU&list=RDvDA8vEvDaMU&start_radio=1"
+				},
+				{
+					"titulo": "Me va a extrañar",
+					"artista": "Ricardo Montaner",
+					"link_cancion": "https://www.youtube.com/watch?v=E2owxNtMKE8&list=RDE2owxNtMKE8&start_radio=1"
+				}
+      ],
+			"participantes": [
+				{
+					"nombre": "Paula Chaves",
+					"puntos": 3
+				},
+				{
+					"nombre": "Evelyn Botto",
+					"puntos": 10
+				},
+				{
+					"nombre": "Luli Gonzalez",
+					"puntos": 1
+				},
+				{
+					"nombre": "Mortedor",
+					"puntos": 0
+				}
+			]
+    }
+  }
+}

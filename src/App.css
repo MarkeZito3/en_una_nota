@@ -1,0 +1,429 @@
+/* Estilo Lollapalooza */
+:root {
+  --lolla-green: #00ff9d;
+  --lolla-purple: #8c00ff;
+  --lolla-pink: #ff00a8;
+  --lolla-blue: #00b8ff;
+  --lolla-dark: #121212;
+  --lolla-light: #f8f8f8;
+}
+
+body {
+  background-color: var(--lolla-dark);
+  color: var(--lolla-light);
+  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.App {
+  text-align: center;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(18,18,18,0.9) 0%, rgba(40,5,60,0.9) 100%);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, var(--lolla-green), var(--lolla-blue));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 800;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.programa-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+  padding: 1rem 0;
+}
+
+.programa-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--lolla-green), var(--lolla-purple), transparent);
+}
+
+.programa-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--lolla-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-button {
+  background: none;
+  border: none;
+  color: var(--lolla-green);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  min-width: 120px;
+}
+
+.nav-button:hover {
+  background: rgba(0, 255, 157, 0.1);
+  transform: translateY(-2px);
+}
+
+.nav-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lista-canciones {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.cancion {
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border-left: 4px solid var(--lolla-green);
+}
+
+.cancion::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(0,255,157,0.1) 0%, rgba(140,0,255,0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.cancion:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 255, 157, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cancion:hover::before {
+  opacity: 1;
+}
+
+.cancion h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.3rem;
+  color: var(--lolla-green);
+  font-weight: 700;
+  position: relative;
+}
+
+.cancion p {
+  margin: 0;
+  color: var(--lolla-light);
+  opacity: 0.8;
+  font-weight: 500;
+  position: relative;
+}
+
+/* Efectos especiales */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.App:hover h1 {
+  animation: pulse 2s infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .App {
+    padding: 1rem;
+    margin: 1rem;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .programa-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav-button {
+    min-width: auto;
+  }
+}
+
+/* Estilo Épico para el Podio */
+.podio-container {
+  margin: 40px 0;
+  text-align: center;
+  perspective: 1000px;
+  margin-bottom: 150px;
+}
+
+.podio-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--lolla-green);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px rgba(0, 255, 157, 0.5);
+  position: relative;
+  display: inline-block;
+}
+
+.podio-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--lolla-green), transparent);
+}
+
+.podio {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 20px;
+  height: 300px;
+  position: relative;
+}
+
+.podio::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 10px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    var(--lolla-blue), 
+    var(--lolla-purple), 
+    var(--lolla-pink), 
+    transparent);
+  border-radius: 10px;
+  filter: blur(5px);
+  z-index: 1;
+}
+
+.podio-participante {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.5s ease;
+  z-index: 2;
+}
+
+/* Primer lugar */
+.podio-participante:first-child {
+  order: 2;
+  height: 220px;
+  animation: glow-gold 2s infinite alternate;
+}
+
+/* Segundo lugar */
+.podio-participante:nth-child(2) {
+  order: 1;
+  height: 180px;
+}
+
+/* Tercer lugar */
+.podio-participante:nth-child(3) {
+  order: 3;
+  height: 160px;
+}
+
+.podio-stand {
+  width: 120px;
+  background: linear-gradient(to bottom, #2a2a2a, #1a1a1a);
+  border-radius: 8px 8px 0 0;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Estilos específicos por posición */
+.podio-participante:first-child .podio-stand {
+  height: 100%;
+  background: linear-gradient(to bottom, #3d2e00, #7d5c00);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+}
+
+.podio-participante:nth-child(2) .podio-stand {
+  height: 80%;
+  background: linear-gradient(to bottom, #3d3d3d, #2d2d2d);
+  box-shadow: 0 0 20px rgba(192, 192, 192, 0.4);
+}
+
+.podio-participante:nth-child(3) .podio-stand {
+  height: 70%;
+  background: linear-gradient(to bottom, #3d1e00, #7d3c00);
+  box-shadow: 0 0 15px rgba(205, 127, 50, 0.4);
+}
+
+.podio-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.podio-participante:first-child .podio-avatar {
+  width: 100px;
+  height: 100px;
+  top: -50px;
+  border: 4px solid gold;
+  box-shadow: 0 0 20px gold;
+}
+
+.podio-participante:nth-child(2) .podio-avatar {
+  border: 3px solid silver;
+}
+
+.podio-participante:nth-child(3) .podio-avatar {
+  border: 3px solid #cd7f32;
+}
+
+.podio-info {
+  position: absolute;
+  bottom: -80px;
+  width: 100%;
+  text-align: center;
+}
+
+.podio-nombre {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.podio-puntos {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--lolla-green);
+}
+
+.podio-participante:first-child .podio-puntos {
+  font-size: 1.8rem;
+  color: gold;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+.podio-medal {
+  position: absolute;
+  top: -70px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 3rem;
+  filter: drop-shadow(0 3px 5px rgba(0,0,0,0.3));
+}
+
+.podio-participante:first-child .podio-medal {
+  font-size: 4rem;
+  top: -80px;
+  filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.7));
+}
+
+/* Animaciones */
+@keyframes glow-gold {
+  0% { box-shadow: 0 0 30px rgba(255, 215, 0, 0.6); }
+  100% { box-shadow: 0 0 50px rgba(255, 215, 0, 0.9); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.podio-participante:first-child {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Efecto de confeti para el ganador */
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: var(--lolla-green);
+  opacity: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .podio {
+    height: 250px;
+    gap: 10px;
+  }
+  
+  .podio-participante:first-child {
+    height: 180px;
+  }
+  
+  .podio-participante:nth-child(2) {
+    height: 150px;
+  }
+  
+  .podio-participante:nth-child(3) {
+    height: 130px;
+  }
+  
+  .podio-stand {
+    width: 90px;
+  }
+  
+  .podio-avatar {
+    width: 60px;
+    height: 60px;
+    top: -30px;
+  }
+  
+  .podio-participante:first-child .podio-avatar {
+    width: 80px;
+    height: 80px;
+    top: -40px;
+  }
+}
